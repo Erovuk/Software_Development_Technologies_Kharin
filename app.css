@@ -1,0 +1,80 @@
+#msg {
+    padding: 7px;
+    background-color: rgb(251, 151, 151);
+    color: brown;
+}
+
+.hidden {
+    display: none;
+}
+
+body {
+    font-family: sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 16px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+th[data-sort] {
+    cursor: pointer;
+}
+
+.unavailable {
+    color: #999;
+}
+
+.block-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+#fillProduct {
+    padding: 6px 8px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+.error {
+    color: #c00;
+    min-height: 1.2em;
+    margin: 4px 0;
+}
+
+.block-form, form {
+    margin-top: 12px;
+}
+
+.highlight {
+    background: #fff3b0;
+}
+
+.star {
+    color: #e0a800;
+}
+
+.odd {
+    background: #f4f4f4;
+}
+
+#event-output, #lab-output {
+    padding: 8px;
+    background: #f5f5f5;
+    min-height: 1.5em;
+}
+
+#my-list li {
+    margin: 4px 0;
+}
